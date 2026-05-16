@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+__pycache__/
+*.pyc
+.venv/
+*.db
+.DS_Store
+static/
+poetry.lock
